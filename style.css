@@ -1,0 +1,25 @@
+:root { color-scheme: light; --bg:#eef4f3; --teks:#173b3f; --utama:#1f6f72; --putih:#fff; --aksen:#ffd36b; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--teks); font: 1rem/1.6 system-ui, sans-serif; }
+header, main { max-width: 680px; margin: auto; padding: 1rem 1.25rem; }
+header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
+nav { display: flex; gap: 1rem; }
+a { color: var(--utama); }
+section { margin-bottom: 3.5rem; }
+.hero { padding-top: 2rem; }
+h1 { font: 2.4rem/1.2 Georgia, serif; margin-bottom: 1rem; }
+h2 { font: 1.5rem Georgia, serif; margin-bottom: 1rem; }
+.mood { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+button { font: inherit; cursor: pointer; padding: .5rem 1.1rem; border: 2px solid var(--utama); border-radius: 999px; background: transparent; color: var(--teks); }
+button[aria-pressed="true"] { background: var(--aksen); }
+.utama { background: var(--utama); color: var(--putih); margin-top: .75rem; }
+label { display: block; }
+textarea { width: 100%; font: inherit; padding: 1rem; border: 1px solid var(--utama); border-radius: 12px; }
+small { display: block; }
+ul { list-style: none; margin-top: 1rem; }
+li { background: var(--putih); padding: 1rem; border-radius: 12px; margin-bottom: .5rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+#napas { text-align: center; }
+#lingkaran { width: 150px; height: 150px; margin: 2.5rem auto; border-radius: 50%; background: var(--aksen); display: grid; place-items: center; transition: transform 4s ease-in-out; }
+#lingkaran.besar { transform: scale(1.35); }
+@media (prefers-reduced-motion: reduce) { #lingkaran { transition: none; } html { scroll-behavior: auto; } }

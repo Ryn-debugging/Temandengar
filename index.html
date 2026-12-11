@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teman Dengar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong>Teman Dengar</strong>
+    <nav><a href="#curhat">Curhat</a><a href="#napas">Tarik napas</a><a href="#bantuan">Bantuan</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Ceritakan saja.<br>Pelan-pelan juga boleh.</h1>
+      <p>Ruang tenang untuk menuliskan apa yang sedang kamu rasakan.</p>
+    </section>
+
+    <section id="curhat">
+      <h2>Hari ini kamu merasa apa?</h2>
+      <div class="mood">
+        <button type="button" aria-pressed="false">Senang</button>
+        <button type="button" aria-pressed="false">Biasa</button>
+        <button type="button" aria-pressed="false">Sedih</button>
+        <button type="button" aria-pressed="false">Cemas</button>
+        <button type="button" aria-pressed="false">Marah</button>
+      </div>
+      <label for="cerita">Ceritamu</label>
+      <textarea id="cerita" rows="6" placeholder="Tulis di sini…"></textarea>
+      <button type="button" id="simpan" class="utama">Simpan cerita</button>
+      <p id="status" role="status"></p>
+      <small>Cerita hanya tampil di halaman ini, tidak dikirim ke siapa pun, dan hilang saat halaman ditutup.</small>
+      <ul id="daftar"></ul>
+    </section>
+
+    <section id="napas">
+      <h2>Tarik napas dulu</h2>
+      <div id="lingkaran">Siap</div>
+      <button type="button" id="mulai" class="utama">Mulai</button>
+    </section>
+
+    <section id="bantuan">
+      <h2>Butuh bicara dengan orang sungguhan?</h2>
+      <p>Kalau kamu merasa tidak aman atau ingin menyakiti diri, hubungi <a href="tel:112">112</a> atau buka <a href="https://www.healing119.id">healing119.id</a>. Kamu juga bisa menghubungi orang yang kamu percaya.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
